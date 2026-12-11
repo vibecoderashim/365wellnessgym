@@ -1,0 +1,11 @@
+{
+  "name": "365-wellness-gym",
+  "compatibility_date": "2026-11-01",
+  "build": {
+    "command": "npm install --no-audit --no-fund && npm run build"
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
